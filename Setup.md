@@ -7,7 +7,7 @@
 
 **rgb:** An array containing 3 integer, this will modify box particle colors
 
-**item:** **"**item_name/id:meta:count:none/custom_name:enchant_id:level:enchant_id:level..**.**
+**item:** **"** item_name/id:meta:count:none/custom_name:enchant_id:level:enchant_id:level... **"**
 
 ### NOTE
 
