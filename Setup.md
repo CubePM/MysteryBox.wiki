@@ -13,7 +13,7 @@
 
 * For box key, the item format is just **"**item_name/id:meta**"**
 
-* Key has a custom name field also with key **name**
+* Key has a custom name field also with field **name**
 
 **lore:** An array containing lore for the key item
 
