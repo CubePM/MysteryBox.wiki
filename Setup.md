@@ -22,7 +22,7 @@
 ### NOTE
 * These two fields are needed 
 
-**item** and **chance** (An integer to determine chance of getting the item, 1 to 100)
+> **item** and **chance** (An integer to determine chance of getting the item, 1 to 100)
 
 * **display** field is optional if you want the reward display text to be custom
 
