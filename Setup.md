@@ -24,6 +24,7 @@
 
 **item** and **chance** (An integer to determine chance of getting the item, 1 to 100)
 
+* **display** field is optional if you want the reward display text to be custom
 
 # Creating a crate
 
@@ -48,10 +49,12 @@
           - 255
           - 255
       items:
-          - item: "bread:0:10"
+          - item: "bread:0:1"
             chance: 30
+            display: "You won a bread"
           - item: "322:0:20"
             chance: 20
+            display: "This is an example custom display text"
           - item: "466:0:1"
             chance: 15
           - item: "49:0:10"
